@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Mahoni's Space" id="meta-description" />
+    <title>Mahoni's Space</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23F4B6C8'/%3E%3Ctext x='16' y='21' font-size='14' text-anchor='middle' fill='%232F2A2A' font-family='Georgia,serif'%3EM%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="style.css?v=12" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+    <header class="site-header">
+      <a href="#about" class="brand" data-i18n="brand">Mahoni's Space</a>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Language / Тіл / Язык">
+          <button type="button" class="lang-btn" data-lang="kk" aria-pressed="false">KK</button>
+          <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-toggle-bar" aria-hidden="true"></span>
+          <span class="menu-toggle-bar" aria-hidden="true"></span>
+          <span class="menu-toggle-bar" aria-hidden="true"></span>
+          <span class="visually-hidden" data-i18n="menuOpen">Menu</span>
+        </button>
+      </div>
+    </header>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <ul>
+        <li><a href="#about" data-i18n="navAbout">About</a></li>
+        <li><a href="#education" data-i18n="navEducation">Education</a></li>
+        <li><a href="#subjects" data-i18n="navSubjects">Subjects</a></li>
+        <li><a href="#skills" data-i18n="navSkills">Skills</a></li>
+        <li><a href="#hobbies" data-i18n="navHobbies">Hobbies</a></li>
+        <li><a href="#activities" data-i18n="navActivities">Activities</a></li>
+        <li><a href="#projects" data-i18n="navProjects">Projects</a></li>
+        <li><a href="#languages" data-i18n="navLanguages">Languages</a></li>
+        <li><a href="#goals" data-i18n="navGoals">Goals</a></li>
+        <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <main id="main">
+      <!-- Hero -->
+      <section id="about" class="hero">
+        <canvas id="sakura" aria-hidden="true"></canvas>
+        <p class="hero-kicker" data-i18n="heroKicker">Personal website</p>
+        <h1 data-i18n="heroTitle">Hello, I'm Zarina</h1>
+        <p class="hero-sub" data-i18n="heroSub">
+          Information Systems student at KBTU, 3rd year.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#projects" data-i18n="heroCtaProjects">View projects</a>
+          <a class="btn" href="#contact" data-i18n="heroCtaContact">Contact</a>
+        </div>
+      </section>
+
+      <!-- About me -->
+      <section id="about-me" class="section">
+        <h2 class="section-title" data-i18n="aboutTitle">About me</h2>
+        <svg class="art" viewBox="0 0 320 140" aria-hidden="true" focusable="false"><g fill="#FFFFFF" stroke="#EFA2B8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g class="float"><circle cx="160" cy="55" r="24"/><path d="M118 122c0-52 84-52 84 0z"/></g><path class="float" style="animation-delay:1s" d="M225 45c-12-16-34 2 0 24 34-22 12-40 0-24z" fill="#F4B6C8"/></g></svg>
+        <div class="card-grid two-col">
+          <article class="card">
+            <p data-i18n="aboutBody1"></p>
+          </article>
+          <article class="card">
+            <p data-i18n="aboutBody2"></p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Education & IT interests -->
+      <section id="education" class="section">
+        <h2 class="section-title" data-i18n="eduTitle">Education</h2>
+        <svg class="art" viewBox="0 0 320 140" aria-hidden="true" focusable="false"><g fill="#FFFFFF" stroke="#EFA2B8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g class="float"><path d="M90 60l70-30 70 30-70 30z"/><path d="M118 76v30c20 18 64 18 84 0V76"/><path d="M230 60v38" fill="none"/><circle cx="230" cy="103" r="6" fill="#F4B6C8"/></g></g></svg>
+        <div class="card-grid two-col">
+          <article class="card">
+            <h3 data-i18n="eduKbtuTitle">KBTU — Information Systems</h3>
+            <p data-i18n="eduKbtuBody"></p>
+            <p data-i18n="eduSchool"></p>
+          </article>
+          <article class="card">
+            <h3 data-i18n="eduItTitle">IT interests</h3>
+            <p data-i18n="eduItIntro"></p>
+          </article>
+        </div>
+        <div class="card it-detail">
+          <p data-i18n="eduItBody"></p>
+        </div>
+      </section>
+
+      <!-- Subjects -->
+      <section id="subjects" class="section">
+        <h2 class="section-title" data-i18n="subjectsTitle">Completed subjects</h2>
+        <svg class="art" viewBox="0 0 320 140" aria-hidden="true" focusable="false"><g fill="#FFFFFF" stroke="#EFA2B8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g class="float"><path d="M160 45c-25-15-50-12-65-4v76c18-9 42-9 65 4 23-13 47-13 65-4V41c-15-8-40-11-65 4z"/><path d="M160 45v76" fill="none"/></g></g></svg>
+        <p class="section-intro" data-i18n="subjectsIntro">Subjects completed during my studies:</p>
+        <ul class="chip-list" id="subject-list" role="list"></ul>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills" class="section">
+        <h2 class="section-title" data-i18n="skillsTitle">My skills</h2>
+        <svg class="art" viewBox="0 0 320 140" aria-hidden="true" focusable="false"><g fill="#FFFFFF" stroke="#EFA2B8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><rect x="90" y="25" width="140" height="85" rx="8"/><path d="M70 122h180" fill="none"/><g class="float"><text x="160" y="78" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="#2F2A2A" stroke="none">&lt;/&gt;</text></g></g></svg>
+        <p class="section-intro" data-i18n="skillsIntro"></p>
+        <ul class="chip-list skill-list" id="skill-list" role="list">
+          <li class="skill-tag"><span data-i18n="skillHtml">HTML &amp; CSS</span><span class="level" data-i18n="skillLevel">basic</span></li>
+          <li class="skill-tag"><span data-i18n="skillSql">SQL</span><span class="level" data-i18n="skillLevel">basic</span></li>
+          <li class="skill-tag"><span data-i18n="skillJava">Java</span><span class="level" data-i18n="skillLevel">basic</span></li>
+          <li class="skill-tag"><span data-i18n="skillPython">Python</span><span class="level" data-i18n="skillLevel">basic</span></li>
+          <li class="skill-tag"><span data-i18n="skillCpp">C++</span><span class="level" data-i18n="skillLevel">basic</span></li>
+          <li class="skill-tag"><span data-i18n="skillNetworksSkill">Computer networks &amp; cybersecurity</span><span class="level" data-i18n="skillLevel">basic</span></li>
+          <li class="skill-tag"><span data-i18n="skillDocs">Presentations, documentation &amp; course projects</span><span class="level" data-i18n="skillLevel">basic</span></li>
+        </ul>
+        <p class="note" data-i18n="skillsNote"></p>
+      </section>
+
+      <!-- Hobbies -->
+      <section id="hobbies" class="section">
+        <h2 class="section-title" data-i18n="hobbiesTitle">Hobbies</h2>
+        <div class="hobby-block">
+        <h3 class="sub-title" data-i18n="dancingTitle">Dancing</h3>
+        <svg class="art" viewBox="0 0 320 140" aria-hidden="true" focusable="false"><circle cx="160" cy="70" r="62" fill="#FFFFFF"/><path d="M20 95Q90 45 160 85T300 60" fill="none" stroke="#F4B6C8" stroke-width="4" stroke-linecap="round"/><g class="float" fill="#EFA2B8" style="animation-delay:0s"><ellipse cx="80" cy="100" rx="11" ry="8"/><path d="M88 100V54l18 8v10l-14-6V100z"/></g><g class="float" fill="#EFA2B8" style="animation-delay:0.8s"><ellipse cx="150" cy="88" rx="11" ry="8"/><path d="M158 88V42l18 8v10l-14-6V88z"/></g><g class="float" fill="#EFA2B8" style="animation-delay:1.6s"><ellipse cx="225" cy="102" rx="11" ry="8"/><path d="M233 102V56l18 8v10l-14-6V102z"/></g></svg>
+        <div class="card-grid two-col">
+          <article class="card">
+            <p data-i18n="dancingBody1"></p>
+          </article>
+          <article class="card">
+            <p data-i18n="dancingBody2"></p>
+          </article>
+        </div>
+        </div>
+        <div class="hobby-block">
+        <h3 class="sub-title" data-i18n="moviesTitle">Movies</h3>
+        <svg class="art" viewBox="0 0 320 140" aria-hidden="true" focusable="false"><circle cx="160" cy="70" r="62" fill="#FFFFFF"/><circle cx="215" cy="35" r="16" fill="#F4B6C8"/><g class="float"><path d="M126 118V68a34 34 0 0 1 68 0v50l-11-10-12 10-11-10-11 10-12-10z" fill="#FFFFFF" stroke="#EFA2B8" stroke-width="3" stroke-linejoin="round"/><circle cx="148" cy="68" r="5" fill="#2F2A2A"/><circle cx="172" cy="68" r="5" fill="#2F2A2A"/><ellipse cx="160" cy="86" rx="6" ry="8" fill="#2F2A2A"/></g><g fill="none" stroke="#EFA2B8" stroke-width="3"><circle cx="70" cy="80" r="28"/><circle cx="70" cy="66" r="7"/><circle cx="57" cy="87" r="7"/><circle cx="83" cy="87" r="7"/></g></svg>
+        <div class="card-grid two-col">
+          <article class="card">
+            <p data-i18n="moviesBody1"></p>
+          </article>
+          <article class="card">
+            <p data-i18n="moviesBody2"></p>
+          </article>
+        </div>
+        </div>
+      </section>
+
+      <!-- Achievements and activities -->
+      <section id="activities" class="section">
+        <h2 class="section-title" data-i18n="activitiesTitle">Achievements and activities</h2>
+        <svg class="art" viewBox="0 0 320 140" aria-hidden="true" focusable="false"><g fill="#FFFFFF" stroke="#EFA2B8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g class="float"><path d="M160 20l15 31 34 5-25 24 6 34-30-16-30 16 6-34-25-24 34-5z"/></g></g></svg>
+        <div class="card">
+          <p data-i18n="activitiesBody"></p>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section">
+        <h2 class="section-title" data-i18n="projectsTitle">Projects</h2>
+        <svg class="art" viewBox="0 0 320 140" aria-hidden="true" focusable="false"><g fill="#FFFFFF" stroke="#EFA2B8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g class="float"><path d="M115 20h90v100h-90z"/><path d="M130 45h60M130 65h60M130 85h35" fill="none"/></g><path class="float" style="animation-delay:1s" d="M230 25l12 12-42 42-16 4 4-16z" fill="#F4B6C8"/></g></svg>
+        <div class="card-grid two-col">
+          <article class="card project-card">
+            <h3 data-i18n="projectTereneTitle">«Терең ой» — youth magazine</h3>
+            <p class="role-badge" data-i18n="projectTereneRole"></p>
+            <p data-i18n="projectTereneBody1"></p>
+            <p data-i18n="projectTereneBody2"></p>
+            <figure class="cover">
+              <img src="assets/teren-oi-cover.jpg" width="600" height="846" loading="lazy" alt="" data-i18n-alt="coverAlt" />
+              <figcaption data-i18n="coverCaption"></figcaption>
+            </figure>
+          </article>
+        </div>
+      </section>
+
+      <!-- Languages -->
+      <section id="languages" class="section">
+        <h2 class="section-title" data-i18n="languagesTitle">Languages</h2>
+        <svg class="art" viewBox="0 0 320 140" aria-hidden="true" focusable="false"><g fill="#FFFFFF" stroke="#EFA2B8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g class="float"><path d="M65 35h75v50H98l-18 16V85H65z"/><text x="102" y="67" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#2F2A2A" stroke="none">Сәлем</text></g><g class="float" style="animation-delay:1.2s"><path d="M180 50h75v50h-15v16l-18-16h-42z"/><text x="218" y="82" text-anchor="middle" font-family="Georgia,serif" font-size="20" fill="#2F2A2A" stroke="none">Hello</text></g></g></svg>
+        <ul class="hobby-list lang-list">
+          <li><span class="hobby-icon" aria-hidden="true">KZ</span><span data-i18n="langKazakh">Kazakh — Native / C2</span></li>
+          <li><span class="hobby-icon" aria-hidden="true">RU</span><span data-i18n="langRussian">Russian — Conversational</span></li>
+          <li><span class="hobby-icon" aria-hidden="true">EN</span><span data-i18n="langEnglish">English — Intermediate / B1</span></li>
+        </ul>
+      </section>
+
+      <!-- Goals -->
+      <section id="goals" class="section">
+        <h2 class="section-title" data-i18n="goalsTitle">My goals</h2>
+        <svg class="art" viewBox="0 0 320 140" aria-hidden="true" focusable="false"><g fill="#FFFFFF" stroke="#EFA2B8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><circle cx="140" cy="75" r="52"/><circle cx="140" cy="75" r="32" fill="#F4B6C8"/><circle cx="140" cy="75" r="12"/><path class="float" d="M140 75l70-50m-16 0h16v15" fill="none"/></g></svg>
+        <div class="card-grid two-col">
+          <article class="card">
+            <p data-i18n="goalsBody1"></p>
+          </article>
+          <article class="card">
+            <p data-i18n="goalsBody2"></p>
+          </article>
+          <article class="card">
+            <p data-i18n="goalsBody3"></p>
+          </article>
+        </div>
+        <p class="note" data-i18n="goalsNote"></p>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section">
+        <h2 class="section-title" data-i18n="contactTitle">Contact</h2>
+        <svg class="art" viewBox="0 0 320 140" aria-hidden="true" focusable="false"><g fill="#FFFFFF" stroke="#EFA2B8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><g class="float"><path d="M75 75L245 25l-45 100-45-32z"/><path d="M155 93L245 25" fill="none"/></g></g></svg>
+        <p class="section-intro" data-i18n="contactIntro"></p>
+        <ul class="contact-list">
+          <li>
+            <span class="contact-label" data-i18n="contactTelegram">Telegram:</span>
+            <a class="contact-link" href="https://t.me/zzarinanazargali" target="_blank" rel="noopener noreferrer">t.me/zzarinanazargali</a>
+          </li>
+          <li>
+            <span class="contact-label" data-i18n="contactGithub">GitHub:</span>
+            <a class="contact-link" href="https://github.com/zarinanazargali" target="_blank" rel="noopener noreferrer">github.com/zarinanazargali</a>
+          </li>
+        </ul>
+        <p class="privacy-note" data-i18n="privacyNote">
+          This site sets no cookies and collects no personal data.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="footer-year"></span> <span data-i18n="brand">Mahoni's Space</span></p>
+    </footer>
+
+    <script src="translations.js?v=12"></script>
+    <script src="app.js?v=12"></script>
+  </body>
+</html>
